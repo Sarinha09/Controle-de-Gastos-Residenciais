@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #e8e8e8;
+  color: #000000;
+}
+
+.container { 
+  padding: 20px 40px; 
+  margin: 0 auto; 
+  max-width: 1200px; 
+}
+.titulo-principal { 
+  text-align: center; 
+  color: #1a1a1a; 
+  margin-bottom: 30px; 
+}
+
+.layout-grid { 
+  display: flex; 
+  align-items: flex-start; 
+  gap: 30px; 
+
+}
+
+.coluna-esquerda { 
+  flex: 2; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 20px; 
+}
+.coluna-direita { 
+  flex: 1; 
+}
+
+.card {
+  background: white;
+  margin-top:10px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.fundo-cinza { 
+  background-color: #f8f9fa; 
+  border: 1px solid #e9ecef; 
+}
+
+.form-flex { 
+  display: flex; 
+  gap: 10px; 
+  flex-wrap: wrap; 
+  margin-bottom: 15px; 
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 120px;
+}
+
+button {
+  padding: 10px 20px; 
+  border: none; 
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-weight: bold;
+}
+.btn-primary { 
+  background: #ff842b; 
+  color: rgb(0, 0, 0); 
+}
+.btn-primary:hover { 
+  background: #0056b3; 
+}
+.btn-danger { 
+  background: #fd6969; 
+  color: white; 
+  padding: 5px 10px; 
+  font-size: 12px; 
+}
+
+.lista-pessoas { 
+  list-style: none; 
+  padding: 0; 
+}
+.lista-pessoas li { 
+  display: flex; 
+  justify-content: space-between; 
+  padding: 10px; 
+  border-bottom: 1px solid #eee; 
+}
+
+.tabela { 
+  width: 100%; 
+  border-collapse: collapse; 
+  margin-top: 10px; 
+}
+.tabela th { 
+  background: #f4f4f4; 
+  text-align: left; 
+  padding: 12px; 
+  border-bottom: 2px solid #ddd; 
+}
+.tabela td { 
+  padding: 12px; 
+  border-bottom: 1px solid #eee; 
+}
+
+.text-green { 
+  color: #4ed292; 
+  font-weight: bold; 
+}
+.text-red { 
+  color: #ff7474; 
+  font-weight: bold; 
+}
+
+.badge-receita { 
+  background: #d4edda; 
+  font-size: 12px; 
+  color: #049125; 
+  padding: 4px 8px; 
+  border-radius: 6px; 
+}
+.badge-despesa { 
+  background: #f8d7da; 
+  color: #c93232; 
+  padding: 4px 8px; 
+  border-radius: 6px; 
+  font-size: 12px; 
+}
+
+.grid-pessoas { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px; 
+}
+.card-pessoa { 
+  padding: 15px; 
+  background: white; 
+  border-radius: 8px; 
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05); 
+}
+.card-total { 
+  margin-top: 20px; 
+  padding: 15px; 
+  background: #343a40; 
+  color: white; 
+  border-radius: 8px; 
+  text-align: center; 
+}
